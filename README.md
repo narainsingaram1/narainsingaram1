@@ -2,7 +2,6 @@
 <p align="center">
   <b>Computer Science student at Georgia Tech</b> · Building AI agents, SWE tools, and product-focused software
 </p>
-
 <p align="center">
   <a href="https://linkedin.com/in/narain-singaram"><img src="https://img.shields.io/badge/LinkedIn-Narain%20Singaram-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://narainsingaram.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge"/></a>
@@ -12,28 +11,13 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a **Computer Science student at Georgia Tech (BS, expected May 2028, 3.89 GPA)** passionate about building software that's reliable, usable, and performant. I split my time between SWE and AI engineering work, with a growing focus on product management.
-
-I build AI agents, browser runtimes, and data pipelines — and I care deeply about the product layer that makes them useful to real people.
-
-<details>
-<summary><b>Currently</b></summary>
-- 🎓 Georgia Tech · B.S. Computer Science (Class of 2028)
-- 🏗️ Building <b>Polaris.ai</b> — a hierarchical multi-agent job intelligence and candidate matching platform (LangGraph, Node.js, Express, React)
-- 🤖 Building AI agents & browser automation tooling
-- 📈 Exploring product management and finance roles
-- 🏆 Won state in FBLA
-</details>
+I'm a Computer Science student at Georgia Tech (BS, expected May 2028, 3.89 GPA). I build software that's reliable, usable, and performant. I split my time between SWE and AI engineering work, with a growing focus on product management. I build AI agents, browser runtimes, and data pipelines, and I care deeply about the product layer that makes them useful to real people.
 
 ---
 
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,python,js,ts,html,css,react,nodejs,postgres,redis,mongodb,aws,azure,vercel,git,linux,vscode,pytorch,fastapi,langgraph,figma,canva&perline=8"/>
-</p>
+## Tech Stack
 
 **Languages:** Go · Rust · Python · TypeScript · JavaScript · HTML/CSS · C++ · SQL
 
@@ -41,62 +25,103 @@ I build AI agents, browser runtimes, and data pipelines — and I care deeply ab
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-<table>
-  <tr>
-    <td align="center"><b>Polaris.ai</b><br><i>Multi-agent job intelligence platform</i><br>
-    <sub>LangGraph · Node.js · Express · React</sub><br>
-    Hierarchical multi-agent platform for job intelligence and candidate matching.</td>
-    <td align="center"><b>FlashSeat</b><br><i>Ticket reservation engine</i><br>
-    <sub>Go · Redis · PostgreSQL</sub><br>
-    High-concurrency ticket reservation engine with distributed locking.</td>
-    <td align="center"><b>Melanoma Detection</b><br><i>Skin-lesion AI classifier</i><br>
-    <sub>PyTorch · EfficientNet-B0 · FastAPI · ONNX</sub><br>
-    HAM10000 classifier with 82.6% accuracy, leakage-free eval, Grad-CAM demo.</td>
-  </tr>
-  <tr>
-    <td align="center"><b>Sable</b><br><i>Rust browser runtime for AI agents</i><br>
-    <sub>Rust · Azure</sub><br>
-    Browser runtime that makes AI agents cheaper, faster, and more accurate on the web.</td>
-    <td align="center"><b>chromaVox</b><br><i>Vocal chain plugin (VST3/AU)</i><br>
-    <sub>C++</sub><br>
-    Listens to your beat and raw vocal, builds a tailored processing chain.</td>
-    <td align="center"><b>internship-agent</b><br><i>Internship application agent</i><br>
-    <sub>Python</sub><br>
-    Agentic tooling to track and manage internship applications.</td>
-  </tr>
-  <tr>
-    <td align="center"><b>studystack</b><br><i>Study tool</i><br>
-    <sub>Python</sub></td>
-    <td align="center"><b>sightscroll</b><br><i>Scrolling utility</i><br>
-    <sub>Python</sub></td>
-    <td align="center"><b>fall2026-vip-2D-Longitudinal-MPC-Controller</b><br><i>VIP traffic simulation</i><br>
-    <sub>Python · MPC control</sub><br>
-    Georgia Tech VIP research optimizing traffic flow with simulation and algorithms.</td>
-  </tr>
-</table>
+### Polaris.ai
+Multi-agent job intelligence platform
+
+LangGraph · Node.js · Express · React
+
+A hierarchical multi-agent platform for job intelligence and candidate matching. It coordinates specialized agents to source, screen, and match candidates, reducing manual recruiting work while keeping a human in the loop.
 
 ---
 
-## 📊 GitHub Stats
+### FlashSeat
+Ticket reservation engine
+
+Go · Redis · PostgreSQL
+
+A high-concurrency ticket reservation engine with distributed locking. Built to handle flash-sale traffic without overselling, using Redis for atomic inventory and PostgreSQL for durable bookings.
+
+---
+
+### Melanoma Detection
+Skin-lesion AI classifier
+
+PyTorch · EfficientNet-B0 · FastAPI · ONNX
+
+A HAM10000 skin-lesion classifier with 82.6% accuracy. Features leakage-free evaluation, a Grad-CAM demo for explainability, and ONNX export for fast inference.
+
+---
+
+### Sable
+Rust browser runtime for AI agents
+
+Rust · Azure
+
+A browser runtime that makes AI agents cheaper, faster, and more accurate on the web. Deployed on Azure, it gives agents reliable control over web navigation and interaction.
+
+---
+
+### chromaVox
+Vocal chain plugin (VST3/AU)
+
+C++
+
+Listens to your beat and raw vocal, then builds a tailored processing chain. A real-time audio plugin that adapts effects to your input.
+
+---
+
+### internship-agent
+Internship application agent
+
+Python
+
+Agentic tooling to track and manage internship applications. Automates the boring parts of applying so you can focus on the interviews.
+
+---
+
+### studystack
+Study tool
+
+Python
+
+A study tool built to help students organize and review course material more effectively.
+
+---
+
+### sightscroll
+Scrolling utility
+
+Python
+
+A scrolling utility that improves how you navigate long pages.
+
+---
+
+### fall2026-vip-2D-Longitudinal-MPC-Controller
+VIP traffic simulation
+
+Python · MPC control
+
+Georgia Tech VIP research optimizing traffic flow with simulation and Model Predictive Control. Working on real city traffic problems, not just tutorials.
+
+---
+
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=narainsingaram1&show_icons=true&theme=tokyonight&hide_border=true" alt="Narain's GitHub stats"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-pins/?username=narainsingaram1&theme=tokyonight&hide_border=true" alt="Top pinned repos"/>
 </p>
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
-<p align="center">
-  <a href="https://linkedin.com/in/narain-singaram">LinkedIn</a> ·
-  <a href="https://narainsingaram.vercel.app">Portfolio</a> ·
-  <a href="mailto:narainsingaram7@gmail.com">Email</a> ·
-  <a href="https://github.com/narainsingaram1">GitHub</a>
-</p>
+Open to internships and full-time roles in SWE, AI engineering, and product management.
 
-<p align="center">
-  <b>Open to internships and full-time roles in SWE, AI engineering, and product management.</b>
-</p>
+[LinkedIn](https://linkedin.com/in/narain-singaram) · [Portfolio](https://narainsingaram.vercel.app) · [Email](mailto:narainsingaram7@gmail.com) · [GitHub](https://github.com/narainsingaram1)
